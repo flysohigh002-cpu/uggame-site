@@ -1,1395 +1,216 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="preview">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>榮耀 Online｜線上遊戲平台，熱門線上遊戲與角色扮演冒險</title>
-<meta name="description" content="榮耀 Online 線上遊戲平台，提供 MMORPG、動作 RPG、冒險與策略等熱門線上遊戲，一個帳號即可進入，並持續更新最新遊戲與活動。">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#140d08">
-<link rel="canonical" href="https://flysohigh002-cpu.github.io/game-site/">
-<link rel="icon" href="logo.png" type="image/png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="榮耀 Online">
-<meta property="og:locale" content="zh_TW">
-<meta property="og:url" content="https://flysohigh002-cpu.github.io/game-site/">
-<meta property="og:title" content="榮耀 Online｜線上遊戲平台">
-<meta property="og:description" content="探索線上遊戲、角色扮演、冒險與更多精彩遊戲內容。">
-<meta property="og:image" content="https://flysohigh002-cpu.github.io/game-site/logo.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "WebSite", "name": "榮耀 Online", "url": "https://flysohigh002-cpu.github.io/game-site/", "inLanguage": "zh-Hant" },
-    { "@type": "Organization", "name": "榮耀 Online", "url": "https://flysohigh002-cpu.github.io/game-site/", "logo": "https://flysohigh002-cpu.github.io/game-site/logo.png" }
-  ]
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e4edfa">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>UG娛樂城｜打造最穩定、安全的娛樂平台。</title>
+<meta name="description" content="UG娛樂城｜提供真人百家樂、電子老虎機、運彩投注站等多元線上快速遊戲服務，支援24H出入金與專屬返水，打造最穩定、安全的娛樂平台。">
+<meta name="google-site-verification" content="ksSia1RmOVDVBReeWyx79naDHDt4mPU4kkPwq_MJxtg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
-<script>
-// ========================================
-// 只需要修改這裡的圖片網址
-// ========================================
-const SITE_IMAGES = {
-
-    logo: "logo.png",   // 已套用「榮耀 Online」Logo；logo.png 要和 index.html 放在同一個資料夾
-
-    background: "background.png", // 固定背景圖
-
-    hero1: "hero1.jpg",
-    hero2: "hero2.jpg",
-    hero3: "hero3.jpg",
-
-    explore: "explore.jpg",
-
-    game1: "game1.jpg",
-    game2: "game2.jpg",
-    game3: "game3.jpg",
-    game4: "game4.jpg",
-    game5: "game5.jpg",
-    game6: "game6.jpg",
-
-    banner: "banner.jpg"
-
-};
-
-// 全站背景影片（選填）：填入 .mp4 網址會循環播放並取代背景圖；留空則不使用
-const BG_VIDEO = "";
-
-const HERO_SLIDES = [
-    { img: SITE_IMAGES.hero1, name: "GAME 01" },
-    { img: SITE_IMAGES.hero2, name: "GAME 02" },
-    { img: SITE_IMAGES.hero3, name: "GAME 03" }
-];
-</script>
-<style>
-:root{
-  --bg:#140d08; --bg2:#1d130c; --bg3:#271a10; --line:rgba(230,192,113,.16);
-  --text:#f5eee1; --mute:#b3a692; --accent:#e6c071; --accent2:#c99a3c; --cold:#5b6bff;
-  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-ul{list-style:none}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{width:min(1240px,100% - 40px);margin:0 auto}
-section{padding:96px 0}
-h2{font-family:var(--serif);font-weight:900;font-size:clamp(28px,4vw,44px);line-height:1.25;letter-spacing:.02em}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
-
-/* 圖片：沒有填網址時顯示暗色佔位 */
-.ph{position:relative;background:radial-gradient(ellipse at 72% 38%,rgba(230,192,113,.2),transparent 55%),linear-gradient(135deg,#2c1e12,#120b06 60%,#241608);overflow:hidden}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-
-/* 按鈕 */
-
-/* Header */
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(20,12,7,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:background .3s}
-header.solid{background:rgba(20,12,7,.92)}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:900;font-size:20px;letter-spacing:.06em}
-.logo img{height:46px;width:auto}
-.menu{display:flex;gap:34px;font-size:15px}
-.menu a{color:var(--mute);transition:color .25s}
-.menu a:hover{color:var(--text)}
-.auth{display:flex;gap:10px}
-.auth .btn{min-height:40px;padding:0 20px;font-size:14px}
-.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:6px}
-.burger i{display:block;width:22px;height:2px;background:var(--text);transition:transform .3s,opacity .3s}
-.burger.open i:nth-child(1){transform:translateY(8px) rotate(45deg)}
-.burger.open i:nth-child(2){opacity:0}
-.burger.open i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-.drawer{display:none}
-
-/* Hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:center;overflow:hidden}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
-.slide.on{opacity:1}
-.slide .ph{position:absolute;inset:0}
-.slide.on .ph img,.slide.on .ph::before{animation:drift 9s ease-out forwards}
-@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,12,7,.92) 0%,rgba(20,12,7,.55) 50%,rgba(20,12,7,.15) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
-#fx{position:fixed;inset:0;z-index:3;width:100%;height:100%;pointer-events:none}
-.hero-body{position:relative;z-index:3;padding-top:68px}
-.hero-game{color:var(--accent);font-size:14px;letter-spacing:.2em;margin-bottom:18px}
-.hero h1{background:linear-gradient(180deg,#fff 15%,#f3d589 58%,#c99a3c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 24px rgba(0,0,0,.6));font-family:var(--serif);font-weight:900;font-size:clamp(40px,7vw,88px);line-height:1.12;letter-spacing:.03em;max-width:9em}
-.hero p{margin:22px 0 36px;font-size:clamp(16px,1.6vw,20px);color:#c9ccd3}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
-.hero-ctrl{position:absolute;z-index:4;right:max(20px,calc((100% - 1240px)/2));bottom:40px;display:flex;align-items:center;gap:12px}
-.arrow{width:48px;height:48px;border:1px solid var(--line);background:rgba(20,12,7,.5);color:var(--text);cursor:pointer;font-size:18px;transition:border-color .3s,background .3s}
-.arrow:hover{border-color:var(--accent);background:rgba(230,192,113,.2)}
-.dots{display:flex;gap:8px;margin-right:8px}
-.dots button{width:28px;height:3px;border:0;background:rgba(255,255,255,.3);cursor:pointer;padding:0}
-.dots button.on{background:var(--accent)}
-
-/* 按鈕（金屬雙框＋掃光） */
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 32px;font:700 15px var(--serif);letter-spacing:.14em;color:#f1dfb4;cursor:pointer;background:linear-gradient(180deg,rgba(66,44,24,.9),rgba(30,19,10,.92));border:1px solid #8a6a2c;box-shadow:inset 0 0 0 3px rgba(20,12,7,.92),inset 0 0 0 4px rgba(230,192,113,.35),0 6px 18px rgba(0,0,0,.45);transition:transform .3s,border-color .3s,box-shadow .3s,color .3s}
-.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,236,170,.4),transparent);transform:skewX(-20deg);transition:left .7s ease}
-.btn:hover{transform:translateY(-2px);color:#fff;border-color:#e6c071;box-shadow:inset 0 0 0 3px rgba(20,12,7,.92),inset 0 0 0 4px rgba(230,192,113,.7),0 10px 26px rgba(0,0,0,.55),0 0 22px rgba(230,192,113,.22)}
-.btn:hover::after{left:130%}
-.btn:active{transform:translateY(0) scale(.98)}
-.btn.primary{color:#2a1a05;text-shadow:0 1px 0 rgba(255,238,190,.6);background:linear-gradient(180deg,#f9e09b 0%,#e2b556 47%,#b98528 53%,#dcaa44 100%);border-color:#6b4a14;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 0 0 3px rgba(255,240,190,.28),inset 0 -3px 6px rgba(120,76,10,.45),0 0 0 1px rgba(230,192,113,.4),0 8px 22px rgba(0,0,0,.55)}
-.btn.primary:hover{color:#1a1004;border-color:#e6c071;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 0 0 3px rgba(255,240,190,.4),inset 0 -3px 6px rgba(120,76,10,.4),0 0 0 1px rgba(255,220,140,.7),0 10px 28px rgba(0,0,0,.55),0 0 30px rgba(230,192,113,.45)}
-.tab.on{color:#2a1a05;font-weight:700;background:linear-gradient(180deg,#f9e09b,#dcaa44);border-color:#e6c071}
-
-/* 分類 */
-.tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tab{min-height:44px;padding:0 20px;background:transparent;border:1px solid var(--line);color:var(--mute);font:500 14px var(--sans);cursor:pointer;transition:all .25s}
-.tab:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
-
-/* 遊戲卡片 */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{position:relative;display:block;background:rgba(30,19,12,.86);border:1px solid var(--line);overflow:hidden;transition:transform .45s,box-shadow .45s,border-color .45s}
-.card .ph{aspect-ratio:16/9}
-.card .ph img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.card:hover{transform:translateY(-6px);border-color:rgba(230,192,113,.6);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(230,192,113,.28)}
-.card:hover .ph img{transform:scale(1.08)}
-.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,12,7,.85),transparent 55%)}
-.card-info{padding:22px 24px 26px}
-.card-type{color:var(--accent);font-size:13px;letter-spacing:.14em}
-.card-name{font-family:var(--serif);font-weight:900;font-size:24px;margin:2px 0 6px}
-.card-desc{color:var(--mute);font-size:15px;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s,opacity .45s,margin .45s}
-.card:hover .card-desc{max-height:80px;opacity:1;margin-bottom:14px}
-.card-go{display:inline-flex;align-items:center;min-height:44px;color:var(--text);font-weight:500;font-size:15px;border-bottom:1px solid var(--accent)}
-.card.hide{display:none}
-@media (hover:none){.card-desc{max-height:none;opacity:1;margin-bottom:14px}}
-
-/* 平台特色 */
-.features{background:rgba(26,16,10,.74);border-block:1px solid rgba(230,192,113,.2)}
-.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px}
-.feat{padding:8px 32px 8px 0;border-right:1px solid var(--line);margin-right:32px}
-.feat:last-child{border:0;margin:0}
-.feat svg{width:36px;height:36px;stroke:var(--accent);fill:none;stroke-width:1.5;margin-bottom:18px}
-.feat h3{font-family:var(--serif);font-size:20px;margin-bottom:8px}
-.feat p{color:var(--mute);font-size:15px}
-
-/* 活動 Banner */
-.banner{position:relative;width:100%;aspect-ratio:16/9;min-height:0;display:flex;align-items:center;border:1px solid var(--line);overflow:hidden}
-.banner .ph{position:absolute;inset:0}
-.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,7,.9),rgba(20,12,7,.2))}
-.banner-body{position:relative;z-index:2;padding:48px;max-width:560px}
-.banner-body p{margin:12px 0 28px;color:#c9ccd3}
-
-/* 遊戲介紹 */
-.explore{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
-.explore .ph{aspect-ratio:16/10;border:1px solid var(--line)}
-.explore p{margin:16px 0 30px;color:var(--mute);font-size:17px}
-
-/* 公告 */
-.news li a{display:flex;gap:32px;align-items:center;padding:24px 4px;border-top:1px solid var(--line);transition:padding .3s,background .3s}
-.news li:last-child a{border-bottom:1px solid var(--line)}
-.news li a:hover{padding-left:18px;background:rgba(255,255,255,.03)}
-.news time{color:var(--accent);font-variant-numeric:tabular-nums;min-width:110px}
-.news span{font-size:18px}
-
-
-
-/* 台灣線上娛樂城推薦 */
-.recommendation{
-  background:linear-gradient(180deg,rgba(12,7,4,.06),rgba(12,7,4,.18));
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-}
-.recommendation-intro{
-  max-width:980px;
-  margin:0 auto;
-}
-.recommendation-intro h3{
-  font-family:var(--serif);
-  font-size:clamp(21px,3vw,30px);
-  line-height:1.4;
-  margin:8px 0 18px;
-}
-.recommendation-intro p{
-  color:var(--mute);
-  font-size:16px;
-  line-height:1.95;
-  margin:0 0 20px;
-}
-.recommendation-intro a{
-  color:var(--accent);
-  text-decoration:underline;
-  text-underline-offset:3px;
-}
-.rec-subtitle{
-  margin:10px 0 26px;
-}
-.rec-point{
-  margin:30px 0 0;
-  padding:26px 28px;
-  border:1px solid var(--line);
-  background:rgba(30,19,12,.52);
-}
-.rec-point h4{
-  font-family:var(--serif);
-  font-size:22px;
-  line-height:1.5;
-  margin-bottom:10px;
-}
-.rec-point p{margin-bottom:12px}
-.rec-point p:last-child{margin-bottom:0}
-@media (max-width:768px){
-  .recommendation-intro h3{font-size:22px;line-height:1.45}
-  .recommendation-intro p{font-size:14px;line-height:1.85}
-  .rec-point{margin-top:18px;padding:18px 16px}
-  .rec-point h4{font-size:19px}
-}
-
-/* 常見問題 FAQ */
-.faq-list{display:grid;gap:12px;max-width:980px;margin:0 auto}
-.faq-item{border:1px solid var(--line);background:rgba(30,19,12,.68);overflow:hidden}
-.faq-item summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:22px;cursor:pointer;padding:22px 24px;color:var(--text);font:700 18px var(--serif);list-style:none}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"＋";flex:none;color:var(--accent);font:400 24px/1 var(--sans);transition:transform .25s}
-.faq-item[open] summary::after{content:"−"}
-.faq-item summary:hover{background:rgba(255,255,255,.03)}
-.faq-answer{padding:0 24px 24px;color:var(--mute);font-size:15px;line-height:1.9}
-.faq-answer p + p{margin-top:10px}
-.faq-answer a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.faq-answer ul{list-style:disc;padding-left:22px;margin-top:10px}
-.faq-answer li + li{margin-top:8px}
-.responsible{background:rgba(26,16,10,.74);border-block:1px solid rgba(230,192,113,.2)}
-.responsible-box{max-width:980px;margin:28px auto 0}
-.responsible-box p{color:var(--mute);font-size:16px;line-height:1.9}
-.responsible-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
-.responsible-list li{padding:18px 20px;border:1px solid var(--line);background:rgba(30,19,12,.58);color:var(--mute);line-height:1.8}
-.responsible-list strong{display:block;color:var(--text);font-family:var(--serif);font-size:18px;margin-bottom:4px}
-.conclusion{padding-top:70px;padding-bottom:82px}
-.conclusion .lead2{max-width:980px;margin:18px auto 0;color:var(--mute);font-size:17px;line-height:1.95}
-@media (max-width:768px){
-  .faq-list{gap:10px}
-  .faq-item summary{padding:18px 17px;font-size:16px;line-height:1.5}
-  .faq-answer{padding:0 17px 18px;font-size:14px;line-height:1.85}
-  .responsible-box{margin-top:20px}
-  .responsible-list{grid-template-columns:1fr;gap:10px;margin-top:18px}
-  .responsible-list li{padding:15px 16px;font-size:14px}
-  .responsible-list strong{font-size:17px}
-  .conclusion{padding-top:30px;padding-bottom:42px}
-  .conclusion .lead2{font-size:15px;line-height:1.85}
-}
-
-
-
-/* ===== 首頁・遊戲攻略文章預覽區 ===== */
-.guides-preview{
-  padding-top:78px;
-  padding-bottom:78px;
-  background:linear-gradient(180deg,rgba(26,16,10,.72),rgba(14,8,5,.82));
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-}
-.guides-preview .sec-head{
-  align-items:end;
-  margin-bottom:28px;
-}
-.guides-preview .guide-more{
-  flex:0 0 auto;
-}
-.guide-preview-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
-}
-.guide-preview-card{
-  display:block;
-  position:relative;
-  overflow:hidden;
-  background:rgba(30,19,12,.9);
-  border:1px solid var(--line);
-  transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
-}
-.guide-preview-card:hover{
-  transform:translateY(-7px);
-  border-color:rgba(230,192,113,.68);
-  box-shadow:0 20px 46px rgba(0,0,0,.52),0 0 0 1px rgba(230,192,113,.18);
-}
-.guide-preview-card:focus-visible{
-  transform:translateY(-4px);
-  border-color:var(--accent);
-}
-.guide-preview-image{
-  aspect-ratio:16/9;
-  position:relative;
-  overflow:hidden;
-  background:linear-gradient(135deg,#2c1e12,#120b06 60%,#241608);
-}
-.guide-preview-image img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transition:transform .7s cubic-bezier(.2,.7,.2,1);
-}
-.guide-preview-card:hover .guide-preview-image img{
-  transform:scale(1.06);
-}
-.guide-preview-image::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(180deg,transparent 45%,rgba(12,7,4,.72));
-  pointer-events:none;
-}
-.guide-preview-info{
-  padding:17px 18px 20px;
-}
-.guide-preview-tag{
-  display:block;
-  color:var(--accent);
-  font-size:12px;
-  letter-spacing:.12em;
-  margin-bottom:5px;
-}
-.guide-preview-title{
-  font-family:var(--serif);
-  font-size:19px;
-  line-height:1.45;
-  font-weight:900;
-}
-.guide-preview-link{
-  display:inline-flex;
-  margin-top:12px;
-  color:var(--text);
-  font-size:14px;
-  border-bottom:1px solid var(--accent);
-  padding-bottom:2px;
-}
-@media (max-width:1024px){
-  .guide-preview-grid{grid-template-columns:repeat(2,1fr);}
-}
-@media (max-width:768px){
-  .guides-preview{padding-top:32px;padding-bottom:34px;}
-  .guides-preview .sec-head{margin-bottom:18px;align-items:flex-start;}
-  .guides-preview .sec-head h2{font-size:28px;}
-  .guide-more{width:100%;}
-  .guide-more .btn{width:100%;min-height:42px;}
-  .guide-preview-grid{grid-template-columns:1fr;gap:12px;}
-  .guide-preview-card{display:grid;grid-template-columns:40% 60%;min-height:124px;}
-  .guide-preview-image{aspect-ratio:auto;min-height:124px;height:100%;}
-  .guide-preview-info{padding:14px 15px 15px;display:flex;flex-direction:column;justify-content:center;}
-  .guide-preview-title{font-size:17px;line-height:1.45;}
-  .guide-preview-tag{font-size:11px;margin-bottom:4px;}
-  .guide-preview-link{margin-top:8px;font-size:13px;}
-}
-
-/* Footer */
-footer{background:rgba(16,10,6,.92);border-top:1px solid var(--line);padding:64px 0 32px}
-.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
-.foot-links{display:flex;gap:12px 32px;flex-wrap:wrap;color:var(--mute);font-size:15px;max-width:520px}
-.foot-links a:hover{color:var(--text)}
-.social{display:flex;gap:10px;margin-top:22px}
-.social a{width:44px;height:44px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
-.social a:hover{border-color:var(--accent);background:rgba(230,192,113,.15)}
-.social svg{width:20px;height:20px;fill:var(--text)}
-.copy{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
-
-/* 全站遊戲氛圍背景 */
-.bg{position:fixed;inset:0;z-index:0;background:var(--bg);overflow:hidden;pointer-events:none}
-.bg-media{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.4}
-.bg-media video{width:100%;height:100%;object-fit:cover}
-.bg-glow{position:absolute;inset:-10% 0;transform:translate3d(0,calc(var(--sy,0) * -.12px),0);background:radial-gradient(60% 45% at 78% 12%,rgba(230,192,113,.17),transparent 70%),radial-gradient(55% 50% at 6% 55%,rgba(91,107,255,.15),transparent 70%),radial-gradient(70% 40% at 60% 100%,rgba(230,192,113,.1),transparent 70%)}
-.bg::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,rgba(8,4,2,.82) 100%)}
-.bg::after{content:"";position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-main,footer{position:relative;z-index:2}
-.hero::before{content:"";position:absolute;inset:-20% 0 0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:conic-gradient(from 200deg at 75% -10%,transparent 0deg,rgba(230,192,113,.15) 8deg,transparent 18deg,rgba(230,192,113,.09) 28deg,transparent 40deg);animation:sway 14s ease-in-out infinite alternate}
-@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
-
-.card-type{display:block}
-.lead{max-width:640px;margin-top:14px;color:var(--mute)}
-
-/* Scroll Reveal：停用，內容固定可見 */
-.rv{
-  opacity:1 !important;
-  visibility:visible !important;
-  transform:none !important;
-  transition:none !important;
-}
-.rv.in{
-  opacity:1 !important;
-  visibility:visible !important;
-  transform:none !important;
-}
-
-/* ===== 固定世界背景・天堂風氛圍優化 ===== */
-body{
-  background:#0b0704;
-}
-
-.bg{
-  position:fixed;
-  inset:0;
-  z-index:0;
-  overflow:hidden;
-  pointer-events:none;
-  background:
-    radial-gradient(75% 48% at 72% 10%, rgba(230,192,113,.12), transparent 68%),
-    radial-gradient(60% 55% at 10% 48%, rgba(83,104,155,.10), transparent 72%),
-    linear-gradient(180deg,#160e09 0%,#0c0704 46%,#070403 100%);
-}
-
-.bg-media{
-  position:absolute;
-  inset:-2%;
-  background-size:cover;
-  background-position:center center;
-  background-repeat:no-repeat;
-  opacity:.58;
-  filter:saturate(.88) contrast(1.08) brightness(.62);
-  transform:scale(1.035);
-  will-change:transform;
-  animation:bgBreath 18s ease-in-out infinite alternate;
-}
-
-.bg-media::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:
-    linear-gradient(90deg,rgba(8,4,2,.72) 0%,rgba(8,4,2,.30) 34%,rgba(8,4,2,.10) 62%,rgba(8,4,2,.44) 100%),
-    linear-gradient(180deg,rgba(8,4,2,.12) 0%,transparent 34%,rgba(8,4,2,.38) 100%);
-}
-
-.bg-media::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:
-    radial-gradient(42% 30% at 74% 18%,rgba(242,210,142,.16),transparent 72%),
-    radial-gradient(30% 26% at 18% 62%,rgba(87,105,170,.10),transparent 70%),
-    linear-gradient(180deg,transparent 55%,rgba(8,4,2,.30) 100%);
-  mix-blend-mode:screen;
-}
-
-.bg-media video{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  filter:saturate(.88) contrast(1.08) brightness(.62);
-}
-
-.bg-glow{
-  position:absolute;
-  inset:-12% -4%;
-  transform:translate3d(0,calc(var(--sy,0) * -.035px),0);
-  background:
-    radial-gradient(28% 18% at 76% 12%,rgba(255,232,172,.12),transparent 76%),
-    radial-gradient(34% 22% at 54% 92%,rgba(230,192,113,.08),transparent 78%),
-    radial-gradient(30% 28% at 4% 48%,rgba(91,107,255,.06),transparent 76%);
-  opacity:.95;
-  will-change:transform;
-}
-
-.bg::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:
-    radial-gradient(ellipse at center,transparent 28%,rgba(7,4,2,.24) 60%,rgba(5,3,2,.84) 100%),
-    linear-gradient(180deg,rgba(5,3,2,.18) 0%,transparent 18%,transparent 74%,rgba(5,3,2,.55) 100%);
-  z-index:2;
-}
-
-.bg::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  opacity:.055;
-  mix-blend-mode:overlay;
-  background-image:
-    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-  background-size:88px 88px;
-  mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 84%,transparent 100%);
-  z-index:3;
-}
-
-main,footer{
-  position:relative;
-  z-index:2;
-}
-
-.hero{
-  isolation:isolate;
-  background:linear-gradient(180deg,rgba(8,4,2,.04),rgba(8,4,2,.18));
-}
-
-.hero::after{
-  background:
-    linear-gradient(90deg,rgba(20,12,7,.88) 0%,rgba(20,12,7,.48) 48%,rgba(20,12,7,.16) 100%),
-    linear-gradient(0deg,rgba(20,12,7,.96) 0%,transparent 33%,rgba(20,12,7,.12) 100%);
-}
-
-section:not(.hero){
-  position:relative;
-}
-
-section:not(.features){
-  background:linear-gradient(180deg,rgba(12,7,4,.03),rgba(12,7,4,.11));
-}
-
-.features{
-  background:
-    linear-gradient(180deg,rgba(14,8,5,.72),rgba(22,12,7,.62)),
-    radial-gradient(50% 80% at 80% 0%,rgba(230,192,113,.06),transparent 72%);
-}
-
-@keyframes bgBreath{
-  from{transform:scale(1.035) translate3d(0,0,0)}
-  to{transform:scale(1.065) translate3d(-.5%,-.35%,0)}
-}
-
-@media (prefers-reduced-motion:reduce){
-  .bg-media{animation:none}
-}
-
-@media (max-width:768px){
-  .bg-media{
-    inset:0;
-    opacity:.50;
-    filter:saturate(.84) contrast(1.06) brightness(.60);
-    animation:none;
-  }
-  .bg-glow{
-    transform:none;
-  }
-  .bg::after{
-    opacity:.035;
-    background-size:64px 64px;
-  }
-}
-
-/* Responsive */
-@media (max-width:1024px){
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .feat-grid{grid-template-columns:repeat(2,1fr);row-gap:40px}
-  .feat:nth-child(2){border:0;margin:0}
-  .explore{grid-template-columns:1fr;gap:32px}
-  .menu,.auth{display:none}
-  .burger{display:flex}
-  .drawer{display:block;position:fixed;top:68px;left:0;right:0;background:rgba(20,12,7,.97);border-bottom:1px solid var(--line);padding:8px 20px 24px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:all .3s;z-index:49}
-  .drawer.open{transform:none;opacity:1;visibility:visible}
-  .drawer a.l{display:block;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
-  .drawer .auth{display:flex;margin-top:20px}
-  .drawer .auth .btn{flex:1;min-height:48px}
-}
-@media (max-width:768px){
-  .banner{
-    aspect-ratio:16 / 9;
-    min-height:0;
-  }
-  section{padding:64px 0}
-  .grid{grid-template-columns:1fr}
-  .hero{align-items:flex-end;padding-bottom:110px}
-  .hero::after{background:linear-gradient(0deg,rgba(20,12,7,.95) 20%,rgba(20,12,7,.4) 70%,rgba(20,12,7,.25))}
-  .hero-ctrl{left:20px;right:20px;bottom:36px;justify-content:space-between}
-  .hero-btns .btn{flex:1}
-  .feat-grid{grid-template-columns:1fr}
-  .feat,.feat:nth-child(2){border:0;margin:0;padding:0}
-  .banner-body{padding:32px 24px}
-  .news li a{gap:16px;flex-direction:column;align-items:flex-start}
-  .tabs{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px}
-  .tab{flex:none}
-}
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  html{scroll-behavior:auto}
-  .rv{opacity:1;transform:none}
-}
-
-/* =====================================================
-   最終手機版：緊湊、防止大空白
-   ===================================================== */
-@media (max-width:768px){
-
-  section{
-    padding:30px 0;
-  }
-
-  .wrap{
-    width:calc(100% - 28px);
-  }
-
-  /* Hero */
-  .hero{
-    min-height:620px;
-    height:620px;
-    padding-bottom:92px;
-  }
-
-  .hero-body{
-    padding-top:0;
-    padding-bottom:6px;
-  }
-
-  .hero-game{
-    margin-bottom:12px;
-  }
-
-  .hero h1{
-    font-size:clamp(38px,10vw,54px);
-    line-height:1.08;
-  }
-
-  .hero p{
-    margin:14px 0 22px;
-    font-size:15px;
-  }
-
-  .hero-btns{
-    gap:10px;
-  }
-
-  .hero-btns .btn{
-    flex:1;
-    min-height:46px;
-    padding:0 16px;
-  }
-
-  .hero-ctrl{
-    left:14px;
-    right:14px;
-    bottom:26px;
-  }
-
-  /* 熱門遊戲 */
-  #games{
-    padding-top:26px;
-    padding-bottom:28px;
-  }
-
-  #games .sec-head{
-    margin-bottom:18px;
-  }
-
-  .grid{
-    grid-template-columns:1fr;
-    gap:12px;
-  }
-
-  .card-info{
-    padding:15px 17px 17px;
-  }
-
-  .card-name{
-    font-size:21px;
-    line-height:1.35;
-    margin:2px 0 4px;
-  }
-
-  .card-desc{
-    font-size:14px;
-    line-height:1.6;
-    margin-bottom:6px;
-  }
-
-  .card-go{
-    min-height:38px;
-    font-size:14px;
-  }
-
-  /* 特色 */
-  .features{
-    padding-top:30px;
-    padding-bottom:30px;
-  }
-
-  .feat-grid{
-    grid-template-columns:1fr;
-    gap:22px;
-    margin-top:22px;
-  }
-
-  .feat,
-  .feat:nth-child(2){
-    border:0;
-    margin:0;
-    padding:0;
-  }
-
-  /* 活動 */
-  #events{
-    padding-top:26px;
-    padding-bottom:26px;
-  }
-
-  .banner{
-    aspect-ratio:16/9;
-    min-height:0;
-  }
-
-  .banner-body{
-    padding:20px;
-  }
-
-  .banner-body h2{
-    font-size:28px;
-  }
-
-  .banner-body p{
-    margin:8px 0 14px;
-    font-size:14px;
-  }
-
-  .banner-body .btn{
-    min-height:42px;
-    padding:0 20px;
-    font-size:14px;
-  }
-
-  /* 探索 */
-  .explore{
-    gap:18px;
-  }
-
-  .explore .ph{
-    aspect-ratio:16/10;
-  }
-
-  .explore p{
-    margin:10px 0 18px;
-    font-size:15px;
-    line-height:1.8;
-  }
-
-  /* 公告 */
-  #news{
-    padding-top:20px;
-    padding-bottom:28px;
-  }
-
-  .news li a{
-    padding:16px 4px;
-  }
-
-  /* Footer */
-  footer{
-    padding:38px 0 22px;
-  }
-
-  /* 固定背景 */
-  .bg-media{
-    inset:0;
-    opacity:.5;
-    animation:none;
-  }
-}
-
-/* 任何情況下都不讓內容因 rv 變透明 */
-.rv,
-.rv.in{
-  opacity:1 !important;
-  visibility:visible !important;
-  transform:none !important;
-}
-
-
-@media (max-width:768px){
-  .hero h1{
-    font-size:34px;
-    line-height:1.15;
-    max-width:none;
-    white-space:nowrap;
-  }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="promotions.css">
+<script src="articles-data.js" defer></script>
+<script src="articles-render.js" defer></script>
+<script src="site.js" defer></script>
 </head>
-<body>
-<div class="bg" aria-hidden="true"><div class="bg-media" id="bgMedia"></div><div class="bg-glow"></div></div>
-<canvas id="fx" aria-hidden="true"></canvas>
+<body class="page-home">
+<header class="site"><div class="wrap bar">
+ <a class="brand" href="index.html" aria-label="UG Online 首頁"><img class="logo" src="logo.png" alt="UG Online" width="48" height="43"></a><!-- Logo：圖檔是 logo.png，要換圖就直接取代該檔案 -->
+ <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="開啟選單"><span></span><span></span><span></span></button>
+ <nav id="menu" aria-label="主選單"><ul><li><a href="index.html">首頁</a></li><li><a href="articles.html">遊戲攻略</a></li><li><a href="promotions.html">活動</a></li><li><a href="articles.html">公告</a></li><li><a href="articles.html">所有文章</a></li><li class="cta-li"><a href="https://ug-tw.com/Register?p=car1" target="_blank" rel="noopener">進入遊戲</a></li></ul></nav>
+</div></header>
+<main id="top" class="home-app">
+<!-- 活動 Banner：圖片放在 promo-XX.jpg（1050×450）。點擊會在新分頁開啟 promotions.html（#pN 會捲到對應那一張）。增減張數就增減 <a class="slide">，圓點會自動跟著變 -->
+<section class="banner"><div class="slider" role="region" aria-roledescription="carousel" aria-label="活動橫幅輪播">
+ <a class="slide" href="promotions.html#p1" target="_blank" rel="noopener" draggable="false" aria-label="歡迎新會員 首儲1000送1000"><img src="promo-01.jpg" alt="歡迎新會員 首儲1000送1000" width="1050" height="450" draggable="false"></a>
+ <a class="slide" href="promotions.html#p2" target="_blank" rel="noopener" draggable="false" aria-label="時時反水 1%起"><img src="promo-02.jpg" alt="時時反水 1%起" width="1050" height="450" draggable="false"></a>
+ <a class="slide" href="promotions.html#p3" target="_blank" rel="noopener" draggable="false" aria-label="VIP專屬尊榮禮遇 獨享專屬福利"><img src="promo-03.jpg" alt="VIP專屬尊榮禮遇 獨享專屬福利" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p4" target="_blank" rel="noopener" draggable="false" aria-label="百家連勝王 UG助你一臂之力"><img src="promo-04.jpg" alt="百家連勝王 UG助你一臂之力" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p5" target="_blank" rel="noopener" draggable="false" aria-label="USDT泰達幣儲值 每筆回饋1%"><img src="promo-05.jpg" alt="USDT泰達幣儲值 每筆回饋1%" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p6" target="_blank" rel="noopener" draggable="false" aria-label="每月5號儲值 領10%"><img src="promo-06.jpg" alt="每月5號儲值 領10%" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p7" target="_blank" rel="noopener" draggable="false" aria-label="現金存取交收服務"><img src="promo-07.jpg" alt="現金存取交收服務" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p8" target="_blank" rel="noopener" draggable="false" aria-label="MLB季後賽排行榜 強棒集結"><img src="promo-08.jpg" alt="MLB季後賽排行榜 強棒集結" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p9" target="_blank" rel="noopener" draggable="false" aria-label="NBA開季任務 完成指定任務解鎖開季獎勵"><img src="promo-09.jpg" alt="NBA開季任務 完成指定任務解鎖開季獎勵" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <a class="slide" href="promotions.html#p10" target="_blank" rel="noopener" draggable="false" aria-label="SUPER足球王者之路 豪取王者獎金"><img src="promo-10.jpg" alt="SUPER足球王者之路 豪取王者獎金" width="1050" height="450" loading="lazy" draggable="false"></a>
+ <div class="dots"></div>
+</div></section>
 
-<header id="hd">
-  <div class="wrap nav">
+<a class="notice" href="articles.html" data-notice><span class="nchip"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a4 4 0 0 1 0 5"/></svg>公告</span><span class="ntxt">【在這裡填公告內容，過長會自動省略】</span></a>
 
-    <a href="#top" class="logo">
-      <img class="logo-img" alt="榮耀 Online" width="69" height="46" hidden>
-      <span class="logo-txt">榮耀 Online</span>
-    </a>
+<section class="gpanel">
+ <div class="cats" aria-label="文章分類" data-home-chips><a class="chip" href="articles.html" aria-current="page">全部</a><a class="chip" href="articles.html">遊戲攻略</a><a class="chip" href="articles.html">活動</a><a class="chip" href="articles.html">公告</a><a class="chip" href="articles.html">新手教學</a></div>
+ <!-- 文章卡片由 articles-data.js 自動產生（到 admin.html 編輯）。點卡片會跳出文章彈窗；下面這 8 張是尚未載入時的預設版位 -->
+ <div class="ggrid" data-home-grid>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 1】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 2】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 3】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 4】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 5】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 6】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 7】</b></span></div>
+<div class="gcard" aria-hidden="true"><span class="gimg"></span><span class="gt"><i></i><b>【文章標題 8】</b></span></div>
+ </div>
+ <p class="allmore"><a class="btn blue" href="articles.html">查看所有文章</a></p>
+</section>
+<!-- ═════════ 卡片設計欄（一列一張）═════════
+     內容已依「UG娛樂城」文章 6 個段落預填，可直接改字。
+     標【】的是你要補的：區塊標題、圖片、連結。
+     增減卡片：複製/刪除一整個 <a class="card media fcard"> … </a>。 -->
+<section class="sec fcards-sec"><div class="wrap">
+ <div class="sec-head"><div><h2><a href="https://ug65588.com/">UG娛樂城介紹</h2><p>UG娛樂城官方｜全台最懂玩家的極速娛樂平台</p></div></div>
+ <div class="grid fcards">
+  <!-- ▼ 卡片 1：圖片換成 <img src="你的圖檔.jpg" alt="說明" width="800" height="600" loading="lazy">；文字可自行修改；href 改成連結 -->
+  <a class="card media fcard" href="https://ug65588.com/">
+   <div class="ph img fimg" role="img" aria-label="UG娛樂城品牌背景與經營理念"><img src="ug-brand-introduction.webp" alt="UG娛樂城品牌背景與經營理念" width="941" height="706" loading="lazy"></div>
+   <div class="body">
+    <span class="ph t">基本資料</span>
+ <h3>UG娛樂城：品牌背景與經營理念</h3>
+          <p>
+            UG娛樂城自2005年起跨足娛樂事業，定位為綜合型線上娛樂平台，致力於整合多元遊戲內容與數位服務，提供豐富且便利的線上娛樂體驗。
 
-    <nav class="menu" aria-label="主選單">
-      <a href="#top">首頁</a>
-      <a href="game-guides.html">遊戲攻略</a>
-      <a href="#hot">熱門遊戲</a>
-      <a href="#events">活動</a>
-      <a href="#news">公告</a>
-      <a href="#recommendation">台灣推薦</a>
-      <a href="#faq">FAQ</a>
-    </nav>
+            平台重視使用者操作感受，持續優化系統介面與服務流程，並支援 iOS、Android 行動裝置及電腦網頁版，讓使用者能依照不同設備與使用習慣選擇合適的操作方式。
 
-    <div class="auth">
-  <a class="btn" href="https://go.246.com.tw/register?promo=car1">登入</a>
-      <a class="btn primary" href="https://lin.ee/5fEfP6L" target="_blank" rel="noopener">客服</a>
-</div>
-
-    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false">
-      <i></i>
-      <i></i>
-      <i></i>
-    </button>
-
-  </div>
-
-  <!-- 手機版選單 -->
-  <div class="drawer" id="drawer">
-    <a class="l" href="#top">首頁</a>
-    <a class="l" href="game-guides.html">遊戲攻略</a>
-    <a class="l" href="#hot">熱門遊戲</a>
-    <a class="l" href="#events">活動</a>
-    <a class="l" href="#news">公告</a>
-    <a class="l" href="#recommendation">台灣線上娛樂城推薦</a>
-    <a class="l" href="#faq">常見問題 FAQ</a>
-
-   <div class="auth">
-  <a class="btn" href="https://go.246.com.tw/register?promo=car1">登入</a>
-      <a class="btn primary" href="https://lin.ee/5fEfP6L" target="_blank" rel="noopener">客服</a>
-</div>
-  </div>
-</header>
-
-<main id="top">
-  <section class="hero" aria-label="主視覺">
-    <div id="slides"></div>
-    <div class="wrap hero-body">
-      <div class="hero-game" id="heroGame" aria-hidden="true" style="display:none"></div>
-      <h1>榮耀 Online<br>踏入全新的遊戲世界</h1>
-      <p>探索角色、世界與精彩冒險。</p>
-      <div class="hero-btns">
-        <a class="btn primary" href="https://go.246.com.tw/register?promo=car1">開始遊戲</a>
-        <a class="btn" href="https://lin.ee/5fEfP6L" target="_blank" rel="noopener">交流社群</a>
-      </div>
-    </div>
-    <div class="hero-ctrl">
-      <div class="dots" id="dots"></div>
-      <button class="arrow" id="prev" aria-label="上一張">&#8592;</button>
-      <button class="arrow" id="next" aria-label="下一張">&#8594;</button>
-    </div>
-  </section>
-
-  <section id="games" aria-labelledby="hot">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <h2 id="hot">熱門遊戲</h2>
-        <div class="tabs" id="tabs" aria-label="遊戲分類"><button type="button" class="tab on" data-filter="all" aria-pressed="true">全部</button><button type="button" class="tab" data-filter="MMORPG" aria-pressed="false">魔童哪吒</button><button type="button" class="tab" data-filter="RPG" aria-pressed="false">財神賀歲</button><button type="button" class="tab" data-filter="Action" aria-pressed="false">電音虎王</button><button type="button" class="tab" data-filter="Adventure" aria-pressed="false">黃金城之謎</button><button type="button" class="tab" data-filter="Strategy" aria-pressed="false">月兔</button></div>
-      </div>
-      <div class="grid" id="grid">
-        <!-- 遊戲 01：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="MMORPG">
-          <div class="ph"><img data-img="game1" alt="GAME 01 Fantasy MMORPG 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Fantasy MMORPG</span>
-            <h3 class="card-name">魔童哪吒</h3>
-            <p class="card-desc">與數萬名玩家同行，征服廣闊的奇幻大陸。高速戰鬥與角色養成，每一次出手都有分量與RSG雷神之錘玩法教學RSG雷神之錘RTP與波動度分析
-在玩 RSG雷神之錘 前，理解遊戲的 RTP（理論回報率）與 波動度對玩家策略非常重要。這不僅幫助你掌握遊戲節奏，也能更理性地安排資金管理與投注策略，提升遊戲體驗。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-
-        <!-- 遊戲 02：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="Action">
-          <div class="ph"><img data-img="game2" alt="GAME 02 Action RPG 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Action RPG</span>
-            <h3 class="card-name">電音虎王</h3>
-            <p class="card-desc">自由探索無縫世界，找出隱藏的故事DJ Tiger x1000（電音虎王 X1000） 的玩法特色、倍率系統、免費遊戲、Bonus Buy、新手建議以及與其他熱門高倍率老虎機的差異，同時也會分享適合哪些玩家體驗。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-
-        <!-- 遊戲 03：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="Adventure">
-          <div class="ph"><img data-img="game3" alt="GAME 03 Open World 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Open World</span>
-            <h3 class="card-name">黃金城之謎</h3>
-            <p class="card-desc">自由探索無縫世界，找出隱藏的故事《RSG電子 勇闖黃金城》能讓玩家用節奏找到財富的真相？《RSG電子 勇闖黃金城》的玩法如何結合機率與策略？黃金節奏密技公開：駕馭節奏，掌握你的爆率節點。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-
-        <!-- 遊戲 04：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="Strategy">
-          <div class="ph"><img data-img="game4" alt="GAME 04 Strategy 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Strategy</span>
-            <h3 class="card-name">月兔</h3>
-            <p class="card-desc">調度軍團、經營領地，用策略決定勝負。為什麼月兔 LUNAR RABBiT攻略月兔 LUNAR RABBiT怎麼玩會成為近期熱門 QT 電子遊戲？。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-
-        <!-- 遊戲 05：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="Adventure">
-          <div class="ph"><img data-img="game5" alt="GAME 05 Adventure 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Adventure</span>
-            <h3 class="card-name">惡魔之門</h3>
-            <p class="card-desc">跟隨主角踏上旅程，解開古老遺跡的謎團。跟著戰神賽特（Storm of Seth）是 ATG 推出的高波動電子遊戲。它沒有傳統賠付線，倍數最高可到 500 倍，4 個聖甲蟲符號則可觸發免費遊戲。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-
-        <!-- 遊戲 06：改名稱、類型、介紹、連結（href）；category 需為 MMORPG / RPG / Action / Adventure / Strategy -->
-        <a class="card rv" href="https://go.246.com.tw/?kiosk=1&promo=car1go" target="_blank" rel="noopener noreferrer" data-cat="RPG">
-          <div class="ph"><img data-img="game6" alt="GAME 06 Online RPG 遊戲封面" width="1280" height="720" loading="lazy" decoding="async"></div>
-          <div class="card-info">
-            <span class="card-type">Online RPG</span>
-            <h3 class="card-name">財神賀歲</h3>
-            <p class="card-desc">榮耀 Online2026多人遊戲推薦：９款經典聚會必玩多人遊戲推薦一次看，讓朋友聚會不再冷場！組隊挑戰副本，打造專屬於你的角色。</p>
-            <span class="card-go">開始遊戲</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ===== 遊戲攻略文章預覽 ===== -->
-  <section id="guide-preview" class="guides-preview" aria-labelledby="guide-preview-title">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <div>
-          <h2 id="guide-preview-title">遊戲攻略</h2>
-          <p class="lead">精選最新遊戲攻略文章，點擊任一文章卡片即可進入完整遊戲攻略頁面。</p>
+            在品牌經營方面，UG娛樂城以服務品質、平台穩定性及多元內容為發展方向，透過持續更新與功能優化，提升整體使用體驗，建立清楚且完整的平台服務架構。
+          </p>
+          <span class="go">閱讀更多</span>
         </div>
-        <div class="guide-more">
-          <a class="btn" href="game-guides.html">查看全部攻略</a>
+      </a>
+
+      <!-- 卡片 2：遊戲介紹 -->
+      <a class="card media fcard" href="https://ug65588.com/">
+        <div class="ph img fimg" role="img" aria-label="UG娛樂城遊戲種類介紹"><img src="ug-game-categories.webp" alt="UG娛樂城遊戲種類介紹" width="941" height="706" loading="lazy"></div>
+        <div class="body">
+          <span class="ph t">遊戲介紹</span>
+          <h3>UG娛樂城遊戲有哪些？七大遊戲類型完整介紹</h3>
+          <p>
+            UG娛樂城整合多元線上遊戲內容，涵蓋電子遊藝、真人娛樂、體育、彩票、棋牌、捕魚與電子競技等不同類型，提供多樣化的娛樂選擇。
+
+            電子遊藝：包含不同主題與玩法的電子遊戲，提供多元遊戲內容。
+
+            真人娛樂：涵蓋百家樂、輪盤、骰寶及其他經典桌上遊戲，依實際開放項目提供選擇。
+
+            體育娛樂：提供足球、籃球、棒球及其他體育賽事相關內容。
+
+            彩票彩球：整合不同類型的彩票及開獎遊戲資訊。
+
+            棋牌遊戲：包含麻將、撲克及其他棋牌類型。
+
+            捕魚遊戲：提供不同場景與玩法的休閒射擊遊戲。
+
+            電子競技：涵蓋熱門電競項目與相關賽事內容。
+
+            平台遊戲館別與實際開放項目，請以官方網站登入後顯示的資訊為準。
+          </p>
+          <span class="go">閱讀更多</span>
         </div>
-      </div>
+      </a>
 
-      <div class="guide-preview-grid">
-        <a class="guide-preview-card rv" href="game-guides.html" aria-label="查看 2026 世界盃進球榜遊戲攻略文章">
-          <div class="guide-preview-image">
-            <img src="guide1.jpg" alt="2026 世界盃進球榜遊戲攻略文章封面" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          <div class="guide-preview-info">
-            <span class="guide-preview-tag">遊戲攻略 01</span>
-            <h3 class="guide-preview-title">2026 世界盃進球榜：金靴獎最新射手排名</h3>
-            <span class="guide-preview-link">閱讀攻略 →</span>
-          </div>
-        </a>
+      <!-- 卡片 3：支付與優惠 -->
+      <a class="card media fcard" href="https://ug65588.com/">
+        <div class="ph img fimg" role="img" aria-label="UG娛樂城支付與會員服務"><img src="ug-payment-membership.webp" alt="UG娛樂城支付與會員服務" width="941" height="706" loading="lazy"></div>
+        <div class="body">
+          <span class="ph t">會員服務</span>
+          <h3>UG娛樂城儲值方式、交易資訊與會員優惠</h3>
+          <p>
+            UG娛樂城提供相關會員交易與服務資訊，讓使用者能依照平台公告及個人需求，了解不同支付管道與操作流程。
 
-        <a class="guide-preview-card rv" href="game-guides.html" aria-label="查看 2026 世界盃助攻榜遊戲攻略文章">
-          <div class="guide-preview-image">
-            <img src="guide2.jpg" alt="2026 世界盃助攻榜遊戲攻略文章封面" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          <div class="guide-preview-info">
-            <span class="guide-preview-tag">遊戲攻略 02</span>
-            <h3 class="guide-preview-title">2026 世界盃助攻榜：最佳助攻手排名</h3>
-            <span class="guide-preview-link">閱讀攻略 →</span>
-          </div>
-        </a>
+            支付方式：實際支援的銀行轉帳、ATM 或 USDT 等方式，請以官方網站當前公告為準。
 
-        <a class="guide-preview-card rv" href="game-guides.html" aria-label="查看 2026 世界盃賽事焦點遊戲攻略文章">
-          <div class="guide-preview-image">
-            <img src="guide3.jpg" alt="2026 世界盃賽事焦點遊戲攻略文章封面" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          <div class="guide-preview-info">
-            <span class="guide-preview-tag">遊戲攻略 03</span>
-            <h3 class="guide-preview-title">2026 世界盃賽事焦點：熱門球隊與觀戰重點</h3>
-            <span class="guide-preview-link">閱讀攻略 →</span>
-          </div>
-        </a>
+            會員活動：平台活動可能包含新會員優惠、節慶活動、會員回饋及其他限定方案，相關資格、參加方式與活動期限應以正式活動規則為準。
 
-        <a class="guide-preview-card rv" href="game-guides.html" aria-label="查看 2026 世界盃球員攻略文章">
-          <div class="guide-preview-image">
-            <img src="guide4.jpg" alt="2026 世界盃球員攻略文章封面" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          <div class="guide-preview-info">
-            <span class="guide-preview-tag">遊戲攻略 04</span>
-            <h3 class="guide-preview-title">2026 世界盃球員攻略：快速掌握關鍵數據</h3>
-            <span class="guide-preview-link">閱讀攻略 →</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
+            優惠資訊：不同活動可能設有申請條件、有效期限及其他使用限制，參與前建議先確認完整活動內容。
 
-  <section class="features" aria-labelledby="why">
-    <div class="wrap">
-      <h2 class="rv" id="why">為什麼選擇我們？</h2>
-      <p class="lead rv">榮耀 Online 提供熱門電子遊戲、精彩娛樂玩法與多樣優惠活動，打造玩家喜愛的娛樂平台 整合 MMORPG、動作 RPG、冒險與策略等多種線上遊戲，一個帳號即可進入，並定期更新內容與活動。</p>
-      <div class="feat-grid">
-        <div class="feat rv"><svg viewBox="0 0 36 36"><rect x="4" y="6" width="28" height="20" rx="2"/><path d="M12 31h12M18 26v5M13 16l4 4 6-8"/></svg><h3>豐富遊戲</h3><p>多種類型遊戲集中在同一個平台，一個帳號進入多款真人娛樂遊戲，包含百家樂、輪盤、骰寶等熱門玩法，
-由專業荷官即時開局，打造最真實的線上賭場體驗。
-支援多桌選擇與高畫質直播，讓玩家享受沉浸式娛樂。</p></div>
-        <div class="feat rv"><svg viewBox="0 0 36 36"><path d="M18 4l4 9 10 1-7.5 6.5L27 30l-9-5-9 5 2.5-9.5L4 14l10-1z"/></svg><h3>多元玩法</h3><p>角色扮演、動作、策略與冒險，每種玩法都有對應的遊戲體育博彩推薦｜即時賽事下注與投注技巧體育博彩涵蓋全球熱門賽事，包括足球、籃球、棒球等多項運動，提供多元下注玩法與即時賠率更新，讓玩家掌握最佳下注時機。結合數據分析與即時直播，打造最專業的投注平台，無論是賽前預測或滾球投注，都能帶來極致刺激與高回報體驗。</p></div>
-        <div class="feat rv"><svg viewBox="0 0 36 36"><path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8z"/><path d="M12 18l4 4 8-8"/></svg><h3>穩定體驗</h3><p>伺服器穩定運作，連線順暢，遊玩過程不中斷棋牌遊戲推薦｜線上真人對戰與經典棋牌玩法
-棋牌遊戲區提供多款經典玩法，如百家樂、炸金花、德州撲克等，支援真人對戰與即時互動，讓玩家感受最真實的博弈體驗。遊戲節奏快速、操作簡單，適合各類型玩家參與，無論休閒娛樂或高手對決，都能找到屬於你的戰場。</p></div>
-        <div class="feat rv"><svg viewBox="0 0 36 36"><path d="M30 18a12 12 0 1 1-4-9"/><path d="M27 3v7h-7"/></svg><h3>持續更新</h3><p>定期推出新遊戲、新內容與限定活動捕魚遊戲推薦｜高爆率多人連線捕魚機
-捕魚遊戲提供多款高人氣捕魚機台，結合即時射擊與倍率獎勵系統，玩家可透過不同砲台策略捕捉高分魚種，享受刺激又有成就感的遊戲體驗。支援多人同場競技，畫面流暢不卡頓，讓你隨時隨地都能開啟捕魚之旅，挑戰高倍率、贏取豐厚獎勵。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="events" aria-label="最新活動">
-    <div class="wrap">
-      <div class="banner rv">
-        <div class="ph" aria-hidden="true"><img data-img="banner" alt="最新活動 Banner" width="1280" height="714" loading="lazy" decoding="async"></div>
-        <div class="banner-body">
-          <h2>最新活動</h2>
-          <p>探索最新遊戲內容與限定活動</p>
-          <a class="btn primary" href="#">查看活動</a>
+            UG娛樂城持續整理會員相關服務資訊，協助使用者了解平台交易流程與活動規範。
+          </p>
+          <span class="go">閱讀更多</span>
         </div>
-      </div>
-    </div>
-  </section>
+      </a>
 
-  <section style="padding-top:0">
-    <div class="wrap explore">
-      <div class="ph rv"><img data-img="explore" alt="榮耀 Online 遊戲場景" width="1280" height="800" loading="lazy" decoding="async"></div>
-      <div class="rv">
-        <h2>探索全新世界</h2>
-        <p>進入充滿冒險、電子遊戲區集合全球熱門老虎機與經典機台玩法，包含高人氣拉霸遊戲、累積彩金、免費旋轉等多種模式，帶來高中獎率與刺激體驗。支援手機與電腦隨時開玩，畫面精緻流暢，讓玩家享受最頂級的線上娛樂。無論你是新手還是資深玩家，都能在這裡找到適合自己的遊戲，輕鬆體驗高回報與快節奏的娛樂快感。角色與故事的線上遊戲世界。在榮耀 Online，你可以選擇喜歡的遊戲類型，結識其他玩家，一起完成任務、挑戰副本與參加限定活動。</p>
-        <a class="btn primary" href="#games">開始探索</a>
-      </div>
-    </div>
-  </section>
+      <!-- 卡片 4：客服支援 -->
+      <a class="card media fcard" href="https://ug65588.com/">
+        <div class="ph img fimg" role="img" aria-label="UG娛樂城客服與會員支援"><img src="ug-customer-support.webp" alt="UG娛樂城客服與會員支援" width="941" height="706" loading="lazy"></div>
+        <div class="body">
+          <span class="ph t">客服支援</span>
+          <h3>UG娛樂城客服服務與會員問題協助</h3>
+          <p>
+            完整的會員服務是線上平台的重要環節。UG娛樂城提供客服支援資訊，協助使用者了解帳戶操作、平台功能及相關服務問題。
 
-  <section id="news" style="padding-top:0" aria-labelledby="news-title">
-    <div class="wrap">
-      <div class="sec-head rv"><h2 id="news-title">最新公告</h2></div>
-      <ul class="news rv" id="newsList">
-        <li><a href="#"><time datetime="2026-10-06">2026.10.06</time><span>平台更新公告</span></a></li>
-        <li><a href="#"><time datetime="2026-10-01">2026.10.01</time><span>新遊戲上線</span></a></li>
-        <li><a href="#"><time datetime="2026-09-28">2026.09.28</time><span>活動公告</span></a></li>
-      </ul>
-    </div>
-  </section>
-</main>
+            帳戶問題：包含會員登入、基本資料及帳戶操作等相關疑問。
 
+            交易諮詢：提供儲值、提款及交易流程的相關資訊，實際處理方式依平台規定為準。
 
+            遊戲問題：協助了解遊戲操作、規則及系統使用方式。
 
+            最新公告：使用者可透過官方網站查詢平台公告、服務異動與相關活動資訊。
 
-  <section id="recommendation" class="recommendation" aria-labelledby="recommendation-title">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <div class="recommendation-intro">
-          <h2 id="recommendation-title">台灣線上娛樂城推薦</h2>
-          <h3>2026平台怎麼選？遊戲、出金、優惠與安全一次比較</h3>
-
-          <p>這幾年台灣玩家接觸線上娛樂平台的方式越來越多，從<a href="https://flysohigh002-cpu.github.io/game-site/#games">電子老虎機</a>、<a href="https://flysohigh002-cpu.github.io/game-site/#games">真人百家樂</a>、<a href="https://flysohigh002-cpu.github.io/game-site/#games">體育運彩</a>，到<a href="https://flysohigh002-cpu.github.io/game-site/#games">棋牌</a>、<a href="https://flysohigh002-cpu.github.io/game-site/#games">彩票</a>與<a href="https://flysohigh002-cpu.github.io/game-site/#games">捕魚遊戲</a>，各家平台提供的內容看起來都差不多，但真正用起來，差異往往藏在遊戲完整度、優惠條款、出入金流程與網站操作細節裡。</p>
-
-          <p>也因為平台數量越來越多，<a https://flysohigh002-cpu.github.io/game-site/#games">「台灣線上娛樂城推薦」</a>、<a https://flysohigh002-cpu.github.io/game-site/#games">「線上娛樂城哪家好」</a>、<a https://flysohigh002-cpu.github.io/game-site/#games">「娛樂城評價」</a>這類搜尋量一直都有。問題是，搜尋結果裡常常同時出現大量廣告、排行榜與推薦文章，新手很容易只看到首儲送多少、體驗金多高，就忽略後面的流水、提款限制與活動規則。</p>
-
-          <p>因此這篇不只整理熱門平台會提供哪些功能，也會從實際使用角度拆解：一間台灣線上娛樂城到底該看哪些條件，才不會只被表面的優惠數字牽著走。</p>
-
-          <div class="rec-point">
-            <h4>一、台灣線上娛樂城推薦到底在比什麼？</h4>
-            <p>挑選線上<a href="https://flysohigh002-cpu.github.io/game-site/#games">娛樂城</a>時，很多人第一個比較的是優惠，但真正影響使用體驗的通常不只這一項。</p>
-
-            <p><strong>遊戲種類是否完整</strong></p>
-            <p>一個常見的線上娛樂城，通常會包含電子老虎機、真人百家樂、體育賽事、棋牌、彩票與捕魚等分類。</p>
-            <p>如果平常只玩單一遊戲，可以直接確認平台是否有自己熟悉的遊戲商與玩法；如果喜歡不同類型輪流玩，就要看分類是否完整、遊戲更新是否正常。</p>
-
-            <p><strong>手機操作是否順暢</strong></p>
-            <p>現在大部分玩家都直接用手機，因此手機娛樂城的操作體驗也很重要。</p>
-            <p>頁面是否會跑版、遊戲載入速度、登入流程、會員中心與客服功能是否好找，都比單純「有沒有APP」更值得比較。</p>
-
-            <p><strong>規則資訊是否清楚</strong></p>
-            <p>真正值得看的不是平台寫「優惠最高多少」，而是有沒有把活動資格、有效投注、提款規則與使用限制說清楚。</p>
-            <p>如果條款藏得很深，或客服對同一個問題每次給的答案都不一樣，就應該多留意。</p>
-          </div>
-
-          <div class="rec-point">
-            <h4>二、線上娛樂城推薦不能只看首儲優惠</h4>
-            <p>新平台最常用來吸引玩家的方式，就是新會員活動、首儲優惠與體驗金。</p>
-            <p>這些優惠並不是不能看，但應該連同條件一起看。</p>
-            <p>例如：</p>
-            <p>首儲贈送比例是多少？需要多少有效投注？哪些遊戲不計算流水？優惠金能不能直接提款？活動有沒有時間限制？</p>
-            <p>同樣是送 1,000 元，如果一家只需要完成合理條件，另一家卻附帶大量限制，實際價值就完全不同。</p>
-            <p>因此做台灣線上娛樂城推薦時，與其只排「誰送最多」，不如比較整套優惠規則是否清楚。</p>
-          </div>
-
-          <div class="rec-point">
-            <h4>三、2026線上娛樂城常見遊戲有哪些？</h4>
-            <p>目前台灣線上娛樂城的內容大致可以分成幾個主要類型。</p>
-
-            <p><strong>電子老虎機</strong></p>
-            <p>電子老虎機仍然是常見分類之一，玩法包含固定連線、Ways、消除掉落、免費遊戲與倍數機制等。</p>
-            <p>挑選時可以查看遊戲規則、RTP、波動特性與特殊功能，而不是只看「爆分」宣傳。</p>
-
-            <p><strong>真人百家樂</strong></p>
-            <p>喜歡桌上遊戲的玩家通常會接觸真人百家樂、輪盤、骰寶、龍虎與21點。</p>
-            <p>真人遊戲比較重視直播畫質、桌檯數量、玩法規則與手機視訊穩定度。</p>
-
-            <p><strong>體育運彩</strong></p>
-            <p>足球、籃球、棒球、網球與電競都是常見項目。</p>
-            <p>除了賽事數量，也要看獨贏、讓分、大小分及滾球等盤口是否容易閱讀。</p>
-
-            <p><strong>棋牌與彩票</strong></p>
-            <p>麻將、德州撲克、牛牛及各類彩票遊戲，也是不少平台會提供的分類。</p>
-            <p>不同遊戲規則差異很大，新手最好先看懂玩法再開始。</p>
-          </div>
+            如遇到操作疑問，建議透過官方公布的客服管道尋求協助，並留意帳戶及個人資料安全。
+          </p>
+          <span class="go">閱讀更多</span>
         </div>
-      </div>
-    </div>
-  </section>
+      </a>
 
-  <section id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <h2 id="faq-title">常見問題 FAQ</h2>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item rv">
-          <summary>Q1：所有 LINE娛樂城 都合法嗎？</summary>
-          <div class="faq-answer">
-            <p>本文每一家平台的營運公司名稱都整理在第四節，玩家可以到經濟部商工登記公示資料查詢服務自行核對立案資訊。在台灣現行法律下，LINE娛樂城 屬於合法經營的線上互動娛樂服務，但<strong>純屬娛樂性質</strong>，平台點數無法直接兌換為現金。詳情請參考<a href="https://flysohigh002-cpu.github.io/game-site/#games">台灣博弈法律解析</a>。</p>
-          </div>
-        </details>
+      <!-- 卡片 5：平台特色 -->
+      <a class="card media fcard" href="https://ug65588.com/">
+        <div class="ph img fimg" role="img" aria-label="UG娛樂城平台特色與跨裝置體驗"><img src="ug-platform-features.webp" alt="UG娛樂城平台特色與跨裝置體驗" width="941" height="706" loading="lazy"></div>
+        <div class="body">
+          <span class="ph t">平台特色</span>
+          <h3>UG娛樂城平台特色與跨裝置使用體驗</h3>
+          <p>
+            UG娛樂城以數位平台服務為核心，整合遊戲內容、會員功能及操作介面，提供不同裝置的使用方式，讓使用者能依照自身需求瀏覽平台資訊。
 
-        <details class="faq-item rv">
-          <summary>Q2：LINE娛樂城 與一般網頁娛樂城有什麼差別？</summary>
-          <div class="faq-answer">
-            <p>最大差別是「遊玩方式」。LINE娛樂城 主要是透過 <strong>LINE 通訊軟體直接開啟遊戲頁面</strong>來進行遊玩，無需下載 APP。只要在 LINE 上完成一鍵授權即可在 LINE 內建瀏覽器中開啟遊戲，部分平台也另外提供網頁版入口。這種「即點即玩」的設計大幅降低了玩家的使用門檻。</p>
-          </div>
-        </details>
+            多裝置支援：提供電腦網頁及行動裝置使用方式，方便使用者透過不同設備瀏覽平台。
 
-        <details class="faq-item rv">
-          <summary>Q3：哪一家 LINE娛樂城 最推薦？</summary>
-          <div class="faq-answer">
-            <p>沒有一家適合所有人。第一節的 5 星級總覽已依綜合評分由高至低排序，可以先從排在前面的平台看起；再搭配第二節的入金門檻與第五節的玩家類型推薦，挑出最符合自己預算與偏好的平台。名次會隨回訪實測調整，最新排行請以<a href="https://flysohigh002-cpu.github.io/game-site/#games">>首頁排行榜</a>為準。</p>
-          </div>
-        </details>
+            操作介面：整合遊戲分類與主要功能，讓使用者更容易查找相關內容。
 
-        <details class="faq-item rv">
-          <summary>Q4：我該選擇 5 星還是 4 星評分的平台？</summary>
-          <div class="faq-answer">
-            <p>5 星評分的平台皆為<strong>榮耀onlion</strong>烈推薦的優質首選。但 4 星評分的平台也都具備穩定的系統表現，主要差異在於客服反應速度或活動回饋深度。<strong>建議首次接觸 LINE娛樂城 的玩家先從 5 星級平台開始體驗</strong>。</p>
-          </div>
-        </details>
+            遊戲分類：依照不同娛樂類型進行內容整理，提升資訊瀏覽的便利性。
 
-        <details class="faq-item rv">
-          <summary>Q5：LINE娛樂城 點數真的不能換現金嗎？</summary>
-          <div class="faq-answer">
-            <p><strong>不可以。</strong> 所有 LINE娛樂城 平台的點數皆<strong>純粹為娛樂使用</strong>，無法直接兌換為新台幣現金。若有任何個人或群組聲稱可以「代為兌現」，皆屬非法行為。提醒玩家將 LINE娛樂城 視為單純的娛樂消費。</p>
-          </div>
-        </details>
+            系統更新：平台功能及服務內容可能隨營運需求調整，相關更新與維護資訊以官方公告為準。
 
-        <details class="faq-item rv">
-          <summary>Q6：這些 LINE娛樂城 收錄哪些遊戲類型？</summary>
-          <div class="faq-answer">
-            <p>本文介紹的 LINE娛樂城 大多以三大遊戲類型為主，各平台實際收錄的遊戲與分類方式不盡相同，請以完整評測為準：</p>
-            <ul>
-              <li><a href="https://flysohigh002-cpu.github.io/game-site/#games">電子老虎機（Slots）</a>：熱門機台</li>
-              <li><a href="https://flysohigh002-cpu.github.io/game-site/#games">捕魚機（Fish Games）</a>：多款互動式捕魚機，部分平台歸類在「街機」</li>
-              <li><a href="https://flysohigh002-cpu.github.io/game-site/#games">棋牌遊戲（Card &amp; Board Games）</a>：常見如十三支、麻將、德州撲克等</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="faq-item rv">
-          <summary>Q7：合法娛樂成旗下的 5 個品牌哪個最值得玩？</summary>
-          <div class="faq-answer">
-            <p><strong>合法娛樂成旗<strong>下的 6 家品牌（榮耀onlion、紅鑽、遊戲茄子、爽爆、來博、來好運）皆為 4 星評分，系統核心相似，主要差異在「視覺風格」與「目標客群」。建議玩家依個人介面偏好選擇。</p>
-          </div>
-        </details>
-
-        <details class="faq-item rv">
-          <summary>Q8：30 元真的可以玩嗎？</summary>
-          <div class="faq-answer">
-            <p>可以。<a https://flysohigh002-cpu.github.io/game-site/#games">辣台娛樂城</a>是本站實測平台中唯一 30 元即可儲值的平台，實測 30 元即可入金成功。但建議玩家以小額試水溫的心態體驗。</p>
-          </div>
-        </details>
-
-        <details class="faq-item rv">
-          <summary>Q9：哪個平台最適合追求 VIP 質感的玩家？</summary>
-          <div class="faq-answer">
-            <p>推薦 3 家具備 VIP 尊榮感的深色精品系平台：<a href="https://flysohigh002-cpu.github.io/game-site/#games">財哥娛樂城</a>、<a href="https://flysohigh002-cpu.github.io/game-site/#games">黑桃A Online</a>、<a href="https://flysohigh002-cpu.github.io/game-site/#games">紅鑽娛樂城</a>。其中財哥娛樂城與黑桃A Online 皆為 5 星評分，紅鑽娛樂城則為 4 星。</p>
-          </div>
-        </details>
-
-        <details class="faq-item rv">
-          <summary>Q10：怎麼判斷一家 LINE娛樂城 是否值得信任？</summary>
-          <div class="faq-answer">
-            <p><strong>榮耀onlion</strong>建議從以下 5 個面向評估：公司營運合法性、系統穩定度、金流到帳效率、客服反應品質、第三方評測參考。</p>
-          </div>
-        </details>
-
-        <details class="faq-item rv">
-          <summary>Q11：手機可以玩嗎？需要下載 APP 嗎？</summary>
-          <div class="faq-answer">
-            <p>可以，而且<strong>不需要下載 APP</strong>。LINE娛樂城 主要透過 LINE 通訊軟體直接開啟遊戲頁面進行遊玩，部分平台另外提供網頁版入口，畫面與操作都針對行動裝置進行了優化。</p>
-          </div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="responsible" aria-labelledby="responsible-title">
-    <div class="wrap">
-      <h2 class="rv" id="responsible-title">責任博弈與正確娛樂觀念</h2>
-      <div class="responsible-box rv">
-        <p><strong>榮耀onlion</strong>在進行每一次平台實測時，都會特別提醒玩家建立正確的娛樂觀念。LINE娛樂城 的本質應是「娛樂消費」而非「賺錢工具」：</p>
-        <ul class="responsible-list">
-          <li><strong>選擇優質平台</strong>避開 2 星評分的平台，優先考慮 4-5 星級的優質平台。</li>
-          <li><strong>設定預算上限</strong>事先決定最高消費金額，並嚴格遵守。</li>
-          <li><strong>避免追損行為</strong>遊戲輸贏為機率性事件，切勿持續加碼。</li>
-          <li><strong>不接受任何「換現」邀約</strong>任何聲稱可將點數換成現金的個人或群組皆屬違法，切勿參與。</li>
-          <li><strong>保持理性休閒心態</strong>將其視為休閒娛樂的一種。</li>
-          <li><strong>定時休息</strong>建議每 1 小時休息 10-15 分鐘。</li>
-        </ul>
-        <p style="margin-top:18px">若你或身邊親友有過度博弈傾向，請參閱我們的<a href="https://flysohigh002-cpu.github.io/game-site/#games">責任博弈專區</a>，尋求專業協助。</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="conclusion" aria-labelledby="conclusion-title">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <h2 id="conclusion-title">選擇適合自己的 LINE娛樂城</h2>
-      </div>
-      <p class="lead2 rv">經過本文對 20 多家 LINE娛樂城 的多角度交叉比較，相信玩家對台灣 LINE娛樂城 市場已有完整的認識。沒有一家平台適合所有人：先用預算篩出入金級距，再從 5 星平台中挑選喜歡的視覺風格，就是最有效率的選法。最新名次請以<a href="https://flysohigh002-cpu.github.io/game-site/#games">首頁排行榜</a>為準，希望這份總整理能幫助玩家做出最適合自己的選擇。</p>
-      <p class="lead2 rv" style="margin-top:14px"><strong>需要再次強調的是，LINE娛樂城 在台灣屬於合法的線上互動娛樂服務，但純屬娛樂性質，平台點數無法直接兌換為現金。</strong> 建議玩家以「娛樂消費」的心態進行遊玩。</p>
-    </div>
-  </section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a href="#top" class="logo"><img class="logo-img" alt="榮耀 Online" width="69" height="46" hidden><span class="logo-txt">榮耀 Online</span></a>
-        <div class="social">
-          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4C11.8 4 10.200 5.500 10.200 8.100v2.700H7.500V14h2.700v8z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.300A4.700 4.700 0 1 0 12 16.700 4.700 4.700 0 0 0 12 7.300zm0 7.700a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM17.200 5.800a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM16.500 2h-9A5.500 5.500 0 0 0 2 7.500v9A5.500 5.500 0 0 0 7.500 22h9a5.500 5.500 0 0 0 5.500-5.500v-9A5.500 5.500 0 0 0 16.500 2zm3.800 14.500a3.800 3.800 0 0 1-3.800 3.800h-9a3.800 3.800 0 0 1-3.800-3.800v-9a3.800 3.800 0 0 1 3.800-3.800h9a3.800 3.800 0 0 1 3.800 3.800z"/></svg></a>
-          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.8 3.6 2.9 10.9c-1.3.5-1.3 1.3-.2 1.6l4.8 1.5 1.8 5.7c.2.6.1.8.8.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.6.3 1.8-.8l3.2-15.2c.3-1.4-.5-2-1.4-1.7zM8.2 13.6l10.8-6.8c.5-.3.9-.1.5.2l-8.8 7.9-.3 3.1-1.4-4.4-3.4-1.1c-.7-.2-.7-.5.1-.8z"/></svg></a>
-          <a href="#" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M19.300 5.300A16 16 0 0 0 15.400 4l-.5 1a14.800 14.800 0 0 0-4.400 0l-.5-1a16 16 0 0 0-3.900 1.300C3.600 9 2.900 12.600 3.200 16.100a16 16 0 0 0 4.800 2.400l1-1.600a10 10 0 0 1-1.600-.8l.4-.3a11.400 11.400 0 0 0 9.800 0l.4.300c-.5.300-1 .600-1.600.800l1 1.600a16 16 0 0 0 4.800-2.400c.4-4-.7-7.500-2.900-10.800zM9.300 14c-.9 0-1.600-.8-1.600-1.800s.7-1.800 1.600-1.800 1.600.8 1.600 1.800-.7 1.800-1.600 1.800zm5.400 0c-.9 0-1.600-.8-1.600-1.800s.7-1.800 1.600-1.800 1.600.8 1.600 1.800-.7 1.800-1.600 1.800z"/></svg></a>
+            透過持續整理平台功能與使用資訊，UG娛樂城致力於提供更清楚且便利的數位娛樂服務體驗。
+          </p>
+          <span class="go">閱讀更多</span>
         </div>
-      </div>
-      <nav class="foot-links" aria-label="頁尾連結">
-        <a href="#">關於平台</a><a href="game-guides.html">遊戲攻略</a><a href="#events">活動</a><a href="#recommendation">台灣推薦</a><a href="#faq">FAQ</a><a href="#responsible-title">責任娛樂</a><a href="https://lin.ee/5fEfP6L" target="_blank" rel="noopener">客服</a><a href="disclaimer.html" target="_blank" rel="noopener">免責聲明</a><a href="terms.html" target="_blank" rel="noopener">使用條款</a><a href="privacy.html" target="_blank" rel="noopener">隱私政策</a>
-      </nav>
-    </div>
-    <div class="copy">© 2026 榮耀 Online</div>
-  </div>
-</footer>
+      </a>
 
-<script>
-// 圖片載入：有填網址就顯示，沒填（或載入失敗）就保留暗色佔位底圖
-function setImg(box, url, alt){
-  if(!url || /^YOUR_/.test(url)) return;
-  const im = document.createElement("img");
-  im.alt = alt || "";
-  im.width = 1920;
-  im.height = 1080;
-  im.decoding = "async";
-  im.loading = "eager";
-  im.src = url;
-  im.onerror = () => im.remove();
-  box.appendChild(im);
-}
+      <!-- 卡片 6：資訊安全 -->
+      <a class="card media fcard" href="https://ug65588.com/">
+        <div class="ph img fimg" role="img" aria-label="UG娛樂城資訊安全與會員保障"><img src="ug-security-protection.webp" alt="UG娛樂城資訊安全與會員保障" width="941" height="706" loading="lazy"></div>
+        <div class="body">
+          <span class="ph t">安全資訊</span>
+          <h3>UG娛樂城資訊安全、個人資料與交易保障</h3>
+          <p>
+            使用線上平台時，帳戶管理、個人資料及交易資訊的保護相當重要。UG娛樂城的使用者應留意平台相關隱私政策、交易規範及帳戶安全說明。
 
-// 先預載三張 Hero 圖，避免手機輪播切換時出現暗色空白。
-HERO_SLIDES.forEach(({img}) => {
-  if(!img || /^YOUR_/.test(img)) return;
-  const preload = new Image();
-  preload.src = img;
-});
-document.querySelectorAll(".logo").forEach(a => {
-  const im = a.querySelector(".logo-img"), tx = a.querySelector(".logo-txt");
-  if(!SITE_IMAGES.logo || /^YOUR_/.test(SITE_IMAGES.logo)) return;
-  im.onload = () => { im.hidden = false; tx.style.display = "none"; };
-  im.src = SITE_IMAGES.logo;
-});
-// 全站背景：影片 > 圖片 > 內建光影
-(function(){
-  const m = document.getElementById("bgMedia");
-  if(BG_VIDEO){
-    const v = document.createElement("video");
-    v.src = BG_VIDEO; v.autoplay = v.muted = v.loop = v.playsInline = true; v.setAttribute("muted","");
-    m.appendChild(v); v.play().catch(()=>{});
-  }else if(SITE_IMAGES.background && !/^YOUR_/.test(SITE_IMAGES.background)){
-    m.style.backgroundImage = 'url("' + SITE_IMAGES.background + '")';
-  }
-  let t = false;
-  addEventListener("scroll", () => { if(t) return; t = true; requestAnimationFrame(() => { document.documentElement.style.setProperty("--sy", scrollY); t = false; }); }, {passive:true});
-})();
+            個人資料：了解平台對會員資料的蒐集、使用及保存方式。
 
-// Header
-const hd = document.getElementById("hd");
-addEventListener("scroll", () => hd.classList.toggle("solid", scrollY > 40), {passive:true});
-const burger = document.getElementById("burger"), drawer = document.getElementById("drawer");
-function toggleMenu(open){
-  burger.classList.toggle("open", open); drawer.classList.toggle("open", open);
-  burger.setAttribute("aria-expanded", open);
-}
-burger.onclick = () => toggleMenu(!drawer.classList.contains("open"));
-drawer.querySelectorAll("a.l").forEach(a => a.onclick = () => toggleMenu(false));
+            帳戶管理：妥善保管登入帳號與密碼，避免將個人帳戶資訊提供給他人。
 
-// Hero 輪播
-const slidesEl = document.getElementById("slides"), dotsEl = document.getElementById("dots"), heroGame = document.getElementById("heroGame");
-let cur = 0, timer;
-HERO_SLIDES.forEach((s, i) => {
-  const d = document.createElement("div"); d.className = "slide" + (i === 0 ? " on" : "");
-  const p = document.createElement("div"); p.className = "ph"; d.appendChild(p);
-  setImg(p, s.img, s.name); slidesEl.appendChild(d);
-  const b = document.createElement("button"); b.setAttribute("aria-label", "第 " + (i+1) + " 張");
-  b.onclick = () => { go(i); restart(); }; dotsEl.appendChild(b);
-});
-function go(n){
-  cur = (n + HERO_SLIDES.length) % HERO_SLIDES.length;
-  slidesEl.querySelectorAll(".slide").forEach((e, i) => e.classList.toggle("on", i === cur));
-  dotsEl.querySelectorAll("button").forEach((e, i) => e.classList.toggle("on", i === cur));
-  heroGame.textContent = HERO_SLIDES[cur].name;
-}
-function restart(){ clearInterval(timer); timer = setInterval(() => go(cur + 1), 5000); }
-document.getElementById("prev").onclick = () => { go(cur - 1); restart(); };
-document.getElementById("next").onclick = () => { go(cur + 1); restart(); };
-go(0); restart();
+            交易資訊：進行任何交易前，應確認官方公告的操作流程、相關條件及交易紀錄。
 
-// 粒子（桌面較多，手機較少，減少動態時停用）
-(function(){
-  if(matchMedia("(prefers-reduced-motion:reduce)").matches) return;
-  const c = document.getElementById("fx"), x = c.getContext("2d");
-  let w, h, ps = [];
-  function size(){
-    w = c.width = c.offsetWidth; h = c.height = c.offsetHeight;
-    const n = w < 768 ? 18 : 42;
-    ps = Array.from({length:n}, () => ({x:Math.random()*w, y:Math.random()*h, r:Math.random()*1.6+.4, v:Math.random()*.35+.1, a:Math.random()*.5+.15}));
-  }
-  size(); addEventListener("resize", size);
-  (function tick(){
-    x.clearRect(0,0,w,h);
-    ps.forEach(p => {
-      p.y -= p.v; p.x += Math.sin(p.y/60)*.15;
-      if(p.y < -5){ p.y = h + 5; p.x = Math.random()*w; }
-      x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283); x.fillStyle = "rgba(255,205,120," + p.a + ")"; x.fill();
-    });
-    requestAnimationFrame(tick);
-  })();
-})();
+            官方資訊：留意網站公告與服務條款，確認平台最新規範及資訊。
 
-// 圖片：依 data-img 對應 SITE_IMAGES；沒填網址就移除，只顯示暗色底圖
-document.querySelectorAll("img[data-img]").forEach(im => {
-  const url = SITE_IMAGES[im.dataset.img];
-  if(!url || /^YOUR_/.test(url)){ im.remove(); return; }
-  im.src = url;
-});
-
-// 遊戲分類篩選
-const cards = document.querySelectorAll("#grid .card");
-const tabBtns = document.querySelectorAll("#tabs .tab");
-tabBtns.forEach(btn => {
-  btn.addEventListener("click", () => {
-    tabBtns.forEach(t => {
-      const on = t === btn;
-      t.classList.toggle("on", on);
-      t.setAttribute("aria-pressed", on);
-    });
-    cards.forEach(card => {
-      const show = btn.dataset.filter === "all" || card.dataset.cat === btn.dataset.filter;
-      card.classList.toggle("hide", !show);
-      if(show) card.classList.add("in");
-    });
-  });
-});
-
-// Scroll Reveal 已停用：所有內容直接顯示。
-document.querySelectorAll(".rv").forEach(el => el.classList.add("in"));
-</script>
-</body>
-</html>
+            資訊安全需要平台與使用者共同重視。建議使用者在使用任何線上娛樂服務前，先確認營運資訊、適用法規及相關風險，並遵守所在地法律規定。
+          </p>
+          <span class="go">閱讀更多</span>
+        </div>
+      </a>
+ </div>
+</div></section>
+<section class="sec art-sec"><div class="wrap">
+<div class="sec-head"><div><h1 class="art-h1">台灣線上娛樂城推薦</h1><p class="art-sub">2026平台怎麼選？遊戲、出金、優惠與安全一次比較</p></div></div>
+<div class="art-intro"><p>這幾年台灣玩家接觸線上娛樂平台的方式越來越多，從電子老虎機、真人百家樂、體育運彩，到棋牌、彩票與捕魚遊戲，各家平台提供的內容看起來都差不多，但真正用起來，差異往往在遊戲完整度、優惠條款、出入金流程與網站操作細節上。</p><p>也因為平台數量越來越多，「台灣線上娛樂城推薦」、「線上娛樂城哪家好」、「娛樂城評價」這類搜尋量一直都有。問題是，搜尋結果裡常常同時出現大量廣告、排行榜與推薦文章，新手很容易只看到首儲送多少、體驗金多高，就忽略後面的流水、提款限制與活動規則。</p><p>因此這篇不只整理熱門平台會提供哪些功能，也會從實際使用角度拆解：一間台灣線上娛樂城到底該看哪些條件，才不會只被表面的優惠數字牽著走。</p></div>
+<div class="art-stack"><div class="card art"><h3>一、台灣線上娛樂城推薦到底在比什麼？</h3><p>挑選線上娛樂城時，很多人第一個比較的是優惠，但真正影響使用體驗的通常不只這一項。</p><h4>遊戲種類是否完整</h4><p>一個常見的線上娛樂城，通常會包含電子老虎機、真人百家樂、體育賽事、棋牌、彩票與捕魚等分類。</p><p>如果平常只玩單一遊戲，可以直接確認平台是否有自己熟悉的遊戲商與玩法；如果喜歡不同類型輪流玩，就要看分類是否完整、遊戲更新是否正常。</p><h4>手機操作是否順暢</h4><p>現在大部分玩家都直接用手機，因此手機娛樂城的操作體驗也很重要。</p><p>頁面是否會跑版、遊戲載入速度、登入流程、會員中心與客服功能是否好找，都比單純「有沒有APP」更值得比較。</p><h4>規則資訊是否清楚</h4><p>真正值得看的不是平台寫「優惠最高多少」，而是有沒有把活動資格、有效投注、提款規則與使用限制說清楚。</p><p>如果條款寫得很深，或客服對同一個問題每次給的答案都不一樣，就應該多留意。</p></div><div class="card art"><h3>二、線上娛樂城推薦不能只看首儲優惠</h3><p>新平台最常用來吸引玩家的方式，就是新會員活動、首儲優惠與體驗金。</p><p>這些優惠並不是不能看，但應該連同條件一起看。</p><p>例如：</p><p>首儲贈送比例是多少？需要多少有效投注？哪些遊戲不計算流水？優惠金能不能直接提款？活動有沒有時間限制？</p><p>同樣是送 1,000 元，如果一家只需要完成合理條件，另一家卻附帶大量限制，實際價值就完全不同。</p><p>因此做台灣線上娛樂城推薦時，與其只排「誰送最多」，不如比較整套優惠規則是否清楚。</p></div><div class="card art"><h3>三、2026線上娛樂城常見遊戲有哪些？</h3><p>目前台灣線上娛樂城的內容大致可以分成幾個主要類型。</p><h4>電子老虎機</h4><p>電子老虎機仍然是常見分類之一，玩法包含固定連線、Ways、消除掉落、免費遊戲與倍數機制等。</p><p>挑選時可以查看遊戲規則、RTP、波動特性與特殊功能，而不是只看「爆分」宣傳。</p><h4>真人百家樂</h4><p>喜歡桌上遊戲的玩家通常會接觸真人百家樂、輪盤、骰寶、龍虎與21點。</p><p>真人遊戲比較重視直播畫質、桌檯數量、玩法規則與手機視訊穩定度。</p><h4>體育運彩</h4><p>足球、籃球、棒球、網球與電競都是常見項目。</p><p>除了賽事數量，也要看獨贏、讓分、大小分及滾球等盤口是否容易閱讀。</p><h4>棋牌與彩票</h4><p>麻將、德州撲克、牛牛及各類彩票遊戲，也是不少平台會提供的分類。</p><p>不同遊戲規則差異很大，新手最好先看懂玩法再開始。</p></div></div>
+</div></section>
+<section class="sec alt art-sec"><div class="wrap">
+<div class="sec-head"><div><h2>責任博弈與正確娛樂觀念</h2><p><a href="https://ug-tw.com/Register?p=car1">UG娛樂</a>在進行每一次平台實測時，都會特別提醒玩家建立正確的娛樂觀念。LINE娛樂城 的本質應是「娛樂消費」而非「賺錢工具」：</p></div></div>
+<div class="grid g2"><div class="card"><h3>選擇優質平台</h3><p>避開 2 星評分的平台，優先考慮 4-5 星級的優質平台。</p></div><div class="card"><h3>設定預算上限</h3><p>事先決定最高消費金額，並嚴格遵守。</p></div><div class="card"><h3>避免追損行為</h3><p>遊戲輸贏為機率性事件，切勿持續加碼。</p></div><div class="card"><h3>不接受任何「換現」邀約</h3><p>任何聲稱可將點數換成現金的個人或群組皆屬違法，切勿參與。</p></div><div class="card"><h3>保持理性休閒心態</h3><p>將其視為休閒娛樂的一種。</p></div><div class="card"><h3>定時休息</h3><p>建議每 1 小時休息 10-15 分鐘。</p></div></div>
+<p class="art-note">若你或身邊親友有過度博弈傾向，請參閱我們的責任博弈專區，尋求專業協助。</p>
+</div></section>
+<section class="sec art-sec"><div class="wrap">
+<div class="sec-head"><div><h2>選擇適合自己的 LINE娛樂城</h2></div></div>
+<div class="card art"><p>經過本文對 20 多家 LINE娛樂城 的多角度交叉比較，相信玩家對台灣 LINE娛樂城 市場已有完整的認識。沒有一家平台適合所有人：先用預算篩出入金級距，再從 5 星平台中挑選喜歡的視覺風格，就是最有效率的選法。最新名次請以首頁排行榜為準，希望這份總整理能幫助玩家做出最適合自己的選擇。</p><p>需要再次強調的是，<a href="https://ug-tw.com/Register?p=car1">UG娛樂城</a> 純屬娛樂性質，平台點數無法直接兌換為現金。建議玩家以「娛樂消費」的心態進行
